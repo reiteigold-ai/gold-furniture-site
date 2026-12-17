@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gold-furniture-site.netlify.app/sitemap.xml
